@@ -37,28 +37,18 @@ Een lijstje aanraders van derden die samen een todo lijst maken. Kan je niet kie
 * http://www.patioandaluz.nl/
 * https://www.thaibyjune.nl/
 * https://www.bistrosophie.nl/
-* https://www.bocagrande.nl/
-* https://www.casapepe.nl/
 * https://umami-restaurant.com/eindhoven/
-* https://www.deluytervelde.nl/
-* https://www.ethiopisch-restaurant.nl/
 * https://www.deoudetelefooncentrale.nl/
 * https://www.deslak.com/eindhoven/
-* https://www.dijk9.nl/
-* https://sushiharu.nl/
 * https://www.sushi2go.nl/
 * https://www.1910.nl/
 * https://www.restaurantgiornale.nl/
-* https://www.djawa.eu/
 * https://www.pippens.nl/
-* https://elpuente.nl/
 * https://asmara-eindhoven.nl/
-* https://www.gezana-eindhoven.com/
 * https://www.meiwaheindhoven.nl/
 * https://dholandsoul.com/
 * https://www.hungying.nl/
 * https://www.ketelhuis.com/
-* https://www.loods61.nl/
 * https://www.natlab.nl/nl/pQwp1iQ/eten-drinken/eten---drinken
 * https://www.nicosmexicanfood.nl/
 * https://www.qpasa.nl/
@@ -73,42 +63,20 @@ Een lijstje aanraders van derden die samen een todo lijst maken. Kan je niet kie
 * https://www.tapasvoorthuis.nl/
 * https://www.thym.nl/
 * https://www.vane-eindhoven.nl/
-* https://www.veera.nl/
 * https://www.xunoodlebar.com/
-* https://zarzo.nl/
 * https://www.flavorandspice.nl/
 * https://www.matsu.nl/
-* https://saffraanrestaurant.nl/
 
 ## Geldrop
 * http://www.steakhousebuenos.nl/
 * https://dezwaan-geldrop.nl/
 
-## Hapert
-* https://www.divino-hapert.nl/
-
-## Heeswijk Dinter
-* https://restaurantpit.nl/
-
-## Meijel
-* https://restaurantnakal.nl/
-
-## Nederweert
-* https://www.restaurantdiverso.nl/
-
-## Nuenen
-* https://www.goestingnuenen.nl
-* https://www.bravoy.nl/
-* https://www.comigo.nl/
-
 ## Oirschot
-* https://www.sntzl.nl/de-zwaan/
 * https://www.de-burgemeester.nl/
 
 ## Oisterwijk
 * https://www.brasserieomejan.nl/
 * https://www.cafekoosje.nl/
-* https://www.detijdoisterwijk.nl/
 * https://www.swaen.nl/
 * https://www.seasons-oisterwijk.nl/
 
@@ -125,18 +93,9 @@ Een lijstje aanraders van derden die samen een todo lijst maken. Kan je niet kie
 * https://www.stadscafedespaarbank.nl/
 * https://www.korenbloemtilburg.nl/
 
-## Uden
-* https://stoked.nu/
-
-## Valkenswaard
-* https://www.pekingosaka.nl/
-* https://www.saporsmaakpaviljoen.nl/
-
 ## Veldhoven
 * https://www.burgemister.nl/
-* https://www.dejavu-veldhoven.nl/
 * https://www.restaurantreverie.nl/
-* https://www.smokeyblinders.nl/
 
 ## Venlo
 * https://www.restaurant-boca.nl/
@@ -152,28 +111,13 @@ Een lijstje aanraders van derden die samen een todo lijst maken. Kan je niet kie
 * https://bbqrestaurantsmook.nl/
 
 ## Waalre
-* https://oudetoren.nl/
-* https://restaurant-eden.nl/
 * https://leemerhoef.nl/
 
-## Westerhoven
-* https://bijdeneut.nl/
-
 # Meerdere vestigingen
-* https://www.silkroad.nl/
-* https://www.sntzl.nl/
 * https://www.trestapasbar.nl/
-* https://suykerbuyck.nl/
 
 # Belgie
-## Arendonk
-* https://www.steppegras.com/
-
 ## Lommel
 * https://www.descheppe.be/
-* https://khao.be/
 * https://mi-media-naranja.be/
 * https://bontenoss.be/
-
-## Neerpelt
-* https://www.ristorantelabaita.be/
